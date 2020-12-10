@@ -9,12 +9,7 @@
 """
 import tmdbv3api
 from tmdbv3api import TMDb, Movie
-import config
 import requests
-
-
-tmdb = TMDb()
-tmdb.[REDACTED-kv_secret]
 
 
 class TMDBInfo:
